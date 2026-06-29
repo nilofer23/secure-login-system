@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login – Secure Login System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="auth-card">
+
+    <!-- Left Panel -->
+    <div class="left-panel">
+        <div class="brand-icon">🔐</div>
+        <h1>Secure Login System</h1>
+        <p>Your data is protected with industry-standard encryption and secure session management.</p>
+        <div class="features">
+            <div class="feat-row">
+                <span class="icon">🔒</span>
+                <span class="label">bcrypt password hashing</span>
+            </div>
+            <div class="feat-row">
+                <span class="icon">🛡️</span>
+                <span class="label">Session-based authentication</span>
+            </div>
+            <div class="feat-row">
+                <span class="icon">🗄️</span>
+                <span class="label">SQLite secure storage</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+        <h2>Welcome back 👋</h2>
+        <p class="subtitle">Sign in to your account to continue.</p>
+
+        <!-- Error message (Flask will show this if login fails) -->
+        {% if error %}
+        <div class="alert alert-error">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST" class="field-group">
+            <div class="field-wrap">
+                <label for="email">Email address</label>
+                <div class="input-icon">
+                    <span class="icon">📧</span>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+            </div>
+
+            <div class="field-wrap">
+                <label for="password">Password</label>
+                <div class="input-icon">
+                    <span class="icon">🔑</span>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+            </div>
+
+            <a href="#" class="forgot-link">Forgot password?</a>
+
+            <button type="submit" class="btn-primary">Sign in</button>
+        </form>
+
+        <div class="divider">
+            <hr><span>don't have an account?</span><hr>
+        </div>
+
+        <p class="auth-footer">
+            New here? <a href="/register">Create an account</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

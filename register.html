@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register – Secure Login System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="auth-card">
+
+    <!-- Left Panel -->
+    <div class="left-panel">
+        <div class="brand-icon">🔐</div>
+        <h1>Join Us Today</h1>
+        <p>Create your account and get access to a secure, encrypted personal dashboard.</p>
+        <div class="features">
+            <div class="feat-row">
+                <span class="icon">✅</span>
+                <span class="label">Free to register</span>
+            </div>
+            <div class="feat-row">
+                <span class="icon">🔒</span>
+                <span class="label">Passwords never stored in plain text</span>
+            </div>
+            <div class="feat-row">
+                <span class="icon">⚡</span>
+                <span class="label">Instant access after signup</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+        <h2>Create an account</h2>
+        <p class="subtitle">Fill in the details below to get started.</p>
+
+        <!-- Error message -->
+        {% if error %}
+        <div class="alert alert-error">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST" class="field-group">
+            <div class="field-wrap">
+                <label for="username">Username</label>
+                <div class="input-icon">
+                    <span class="icon">👤</span>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Choose a username"
+                        required
+                        autocomplete="username"
+                    >
+                </div>
+            </div>
+
+            <div class="field-wrap">
+                <label for="email">Email address</label>
+                <div class="input-icon">
+                    <span class="icon">📧</span>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+            </div>
+
+            <div class="field-wrap">
+                <label for="password">Password</label>
+                <div class="input-icon">
+                    <span class="icon">🔑</span>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a strong password"
+                        required
+                        autocomplete="new-password"
+                    >
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary">Create account</button>
+        </form>
+
+        <div class="divider">
+            <hr><span>already have an account?</span><hr>
+        </div>
+
+        <p class="auth-footer">
+            <a href="/login">Sign in instead</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard – Secure Login System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="dashboard-wrapper">
+
+    <!-- Header -->
+    <div class="dashboard-header">
+        <div>
+            <h1>🔐 Secure Login System</h1>
+            <span>Personal Dashboard</span>
+        </div>
+        <a href="/logout" class="btn-logout">Logout</a>
+    </div>
+
+    <!-- Body -->
+    <div class="dashboard-body">
+
+        <!-- Welcome Box -->
+        <div class="welcome-box">
+            <h2>Welcome back, {{ user }}! 👋</h2>
+            <p>You are successfully logged in. Your session is active and secure.</p>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <span class="stat-label">Session Status</span>
+                <span class="stat-value">🟢 Active</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Auth Method</span>
+                <span class="stat-value">🔒 bcrypt</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Logged in as</span>
+                <span class="stat-value">{{ user }}</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,379 @@
+/* ── Reset & Base ── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f4f9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── Split Screen Card ── */
+.auth-card {
+    display: flex;
+    width: 860px;
+    min-height: 520px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(26, 111, 196, 0.12);
+    background: #fff;
+}
+
+/* ── Left Panel (Blue) ── */
+.left-panel {
+    width: 42%;
+    background: linear-gradient(145deg, #1a6fc4, #1557a0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 2rem;
+    gap: 1.25rem;
+    text-align: center;
+}
+
+.brand-icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+}
+
+.left-panel h1 {
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.left-panel p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.88rem;
+    line-height: 1.65;
+    max-width: 220px;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.feat-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.feat-row span.icon {
+    font-size: 1rem;
+}
+
+.feat-row span.label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.82rem;
+}
+
+/* ── Right Panel (White Form) ── */
+.right-panel {
+    width: 58%;
+    padding: 2.75rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.1rem;
+    background: #fff;
+}
+
+.right-panel h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.right-panel .subtitle {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-top: -0.6rem;
+}
+
+/* ── Form Fields ── */
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.field-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-wrap label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.input-icon {
+    position: relative;
+}
+
+.input-icon .icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    color: #9ca3af;
+    pointer-events: none;
+}
+
+.input-icon input {
+    width: 100%;
+    padding: 10px 12px 10px 36px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #1a1a2e;
+    background: #f9fafb;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-icon input:focus {
+    border-color: #1a6fc4;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(26, 111, 196, 0.1);
+}
+
+.input-icon input::placeholder {
+    color: #c4c9d4;
+}
+
+/* ── Extras ── */
+.forgot-link {
+    font-size: 0.78rem;
+    color: #1a6fc4;
+    text-align: right;
+    text-decoration: none;
+    margin-top: -6px;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+    width: 100%;
+    padding: 11px;
+    background: #1a6fc4;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    letter-spacing: 0.01em;
+}
+
+.btn-primary:hover {
+    background: #1557a0;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* ── Divider ── */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.divider hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #e5e7eb;
+}
+
+.divider span {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+/* ── Footer Link ── */
+.auth-footer {
+    font-size: 0.83rem;
+    color: #6b7280;
+    text-align: center;
+}
+
+.auth-footer a {
+    color: #1a6fc4;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ── Alert Messages ── */
+.alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 500;
+}
+
+.alert-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.alert-success {
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* ── Dashboard Card ── */
+.dashboard-wrapper {
+    width: 860px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(26, 111, 196, 0.12);
+    overflow: hidden;
+}
+
+.dashboard-header {
+    background: linear-gradient(145deg, #1a6fc4, #1557a0);
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dashboard-header h1 {
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.dashboard-header span {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.85rem;
+}
+
+.btn-logout {
+    padding: 7px 18px;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    border-radius: 8px;
+    font-size: 0.83rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-logout:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.dashboard-body {
+    padding: 2rem 2.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.welcome-box {
+    background: #f0f4f9;
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    border-left: 4px solid #1a6fc4;
+}
+
+.welcome-box h2 {
+    font-size: 1.15rem;
+    color: #1a1a2e;
+    font-weight: 600;
+}
+
+.welcome-box p {
+    font-size: 0.87rem;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 14px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #f9fafb;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat-card .stat-label {
+    font-size: 0.78rem;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.stat-card .stat-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+/* ── Responsive ── */
+@media (max-width: 680px) {
+    .auth-card, .dashboard-wrapper {
+        flex-direction: column;
+        width: 95vw;
+        min-height: unset;
+    }
+    .left-panel {
+        width: 100%;
+        padding: 1.75rem 1.5rem;
+    }
+    .right-panel {
+        width: 100%;
+        padding: 1.75rem 1.5rem;
+    }
+    .stats-row {
+        flex-direction: column;
+    }
+}
